@@ -3,7 +3,6 @@ class Isomer < Formula
   homepage "https://github.com/atomdrift-project/isomer"
 
   license "Apache-2.0"
-  revision 1
 
   head do
     url "https://github.com/atomdrift-project/isomer.git", branch: "main"
@@ -21,24 +20,24 @@ class Isomer < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/atomdrift-project/isomer/releases/download/v0.5.0/isomer-0.5.0-aarch64-apple-darwin.tar.gz"
-      sha256 "db8694700dbf10e34a76406520cbac8d46d720da261bf9bb531b383fbbee8455"
+      url "https://github.com/atomdrift-project/isomer/releases/download/v0.6.0/isomer-0.6.0-aarch64-apple-darwin.tar.gz"
+      sha256 "d4908abc6b4d8ad632856e28c9b636c7606dfffc1835f5cf99e3179a7744702b"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/isomer/releases/download/v0.5.0/isomer-0.5.0-x86_64-apple-darwin.tar.gz"
-      sha256 "1bc55a5ce79d00030f9a1e8c7cefa1818252251f0d1d488cd122bb0af28b569a"
+      url "https://github.com/atomdrift-project/isomer/releases/download/v0.6.0/isomer-0.6.0-x86_64-apple-darwin.tar.gz"
+      sha256 "b202b3b4acf532d79dea3576758dcef3b0c2a121433db7f75dc6e023b1d14c05"
     end
   end
 
   # Static musl binaries avoid host glibc and libstdc++ requirements.
   on_linux do
     on_arm do
-      url "https://github.com/atomdrift-project/isomer/releases/download/v0.5.0/isomer-0.5.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "b72212062d3a20205d44a665459713b0c6858af0a0efe17ea19ff28ed004de56"
+      url "https://github.com/atomdrift-project/isomer/releases/download/v0.6.0/isomer-0.6.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "0ba7feadef7eb6afe450359f7cae487cada9e5edad6484933c0d63e1b6e3e07f"
     end
     on_intel do
-      url "https://github.com/atomdrift-project/isomer/releases/download/v0.5.0/isomer-0.5.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "e4758c98f9587dd37d54b26b9b58882416c8925e912640bbf106f80bd564cce5"
+      url "https://github.com/atomdrift-project/isomer/releases/download/v0.6.0/isomer-0.6.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9a60fd5322ebdcc2e2b80ee799a6aa6fedfbd7ad9a0810c04c5f29cb68b72431"
     end
   end
 
